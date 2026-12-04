@@ -931,10 +931,10 @@
       .stack-bounce { position: absolute; right: clamp(1.5rem, 5vw, 4rem); top: 50%; transform: translateY(-50%);
         display: grid; grid-template-columns: repeat(4, 3.6rem); gap: 1rem; z-index: 1; }
       .stack-bounce span { width: 3.6rem; height: 3.6rem; border-radius: 16px; display: grid; place-items: center;
-        background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25);
+        background: rgba(255,255,255,0.92); border: 1px solid rgba(255,255,255,0.6); box-shadow: 0 10px 24px -12px rgba(0,0,0,0.45);
         backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
         animation: hop 2.4s cubic-bezier(0.3, 0, 0.3, 1) infinite; transition: background 0.2s; }
-      .stack-bounce span:hover { background: rgba(255,255,255,0.22); }
+      .stack-bounce span:hover { background: #fff; }
       .stack-bounce img { width: 1.7rem; height: 1.7rem; display: block; }
       .stack-bounce span:nth-child(4n+2) { animation-delay: -0.3s; } .stack-bounce span:nth-child(4n+3) { animation-delay: -0.6s; }
       .stack-bounce span:nth-child(4n+4) { animation-delay: -0.9s; } .stack-bounce span:nth-child(n+5) { animation-duration: 2.8s; }
@@ -943,7 +943,8 @@
       @media (max-width: 1040px) { .stack-bounce { position: static; transform: none; margin-top: 2rem; grid-template-columns: repeat(6, 3rem); gap: 0.7rem; }
         .stack-bounce span { width: 3rem; height: 3rem; } .stack-bounce img { width: 1.4rem; height: 1.4rem; } }
       @media (max-width: 520px) { .stack-bounce { grid-template-columns: repeat(4, 3rem); } }
-\n      /* Hero terminal */
+
+      /* Hero terminal */
       .term-wrap { position: relative; justify-self: center; width: min(27rem, 92vw); }
       .term { border-radius: 18px; overflow: hidden; border: 1px solid var(--line);
         background: #0b0c1a; box-shadow: 0 30px 60px -25px rgba(0,0,0,0.6), 0 0 60px -20px rgba(139,92,246,0.55); }
@@ -958,7 +959,8 @@
       .term-wrap .c4 { bottom: 22%; left: -2.4rem; animation-delay: -2.4s; }
       .catch { display: block; margin-top: 0.8rem; font-size: 0.9rem; font-weight: 600; color: var(--muted); letter-spacing: 0.01em; }
       @media (max-width: 820px) { .term-wrap .c1 { left: -0.4rem; } .term-wrap .c2 { right: -0.4rem; } .term-wrap .c4 { left: -0.4rem; } }
-\n      @media (max-width: 820px) { .xp-grid { grid-template-columns: 1fr; } }
+
+      @media (max-width: 820px) { .xp-grid { grid-template-columns: 1fr; } }
       @media (prefers-reduced-motion: reduce) {
         .intro > * { opacity: 1; transform: none; }
       }
@@ -1457,7 +1459,7 @@
           <a href="https://github.com/suziejoy" target="_blank" rel="noopener">GitHub</a>
           <a href="Suzie-Joy-Musimbi-CV.pdf" download>Download CV</a>
         </div>
-        <div class="stack-bounce" aria-hidden="true"><span title="Python"><img src="https://cdn.simpleicons.org/python/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Flask"><img src="https://cdn.simpleicons.org/flask/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Apache OpenWhisk"><img src="https://cdn.simpleicons.org/apacheopenwhisk/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Apache Kafka"><img src="https://cdn.simpleicons.org/apachekafka/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Docker"><img src="https://cdn.simpleicons.org/docker/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="MySQL"><img src="https://cdn.simpleicons.org/mysql/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Linux"><img src="https://cdn.simpleicons.org/linux/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="GitHub"><img src="https://cdn.simpleicons.org/github/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="React"><img src="https://cdn.simpleicons.org/react/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Next.js"><img src="https://cdn.simpleicons.org/nextdotjs/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="PHP"><img src="https://cdn.simpleicons.org/php/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Postman"><img src="https://cdn.simpleicons.org/postman/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span></div>
+        <div class="stack-bounce" aria-hidden="true"><span title="Python"><img src="https://cdn.simpleicons.org/python" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Flask"><img src="https://cdn.simpleicons.org/flask" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Apache OpenWhisk"><img src="https://cdn.simpleicons.org/apacheopenwhisk" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Apache Kafka"><img src="https://cdn.simpleicons.org/apachekafka" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Docker"><img src="https://cdn.simpleicons.org/docker" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="MySQL"><img src="https://cdn.simpleicons.org/mysql" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Linux"><img src="https://cdn.simpleicons.org/linux" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="GitHub"><img src="https://cdn.simpleicons.org/github" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="React"><img src="https://cdn.simpleicons.org/react" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Next.js"><img src="https://cdn.simpleicons.org/nextdotjs" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="PHP"><img src="https://cdn.simpleicons.org/php" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Postman"><img src="https://cdn.simpleicons.org/postman" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span></div>
       </div>
 
       <footer>
