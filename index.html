@@ -926,7 +926,24 @@
       .socials a:hover { background: rgba(255,255,255,0.18); transform: translateY(-2px); }
 
 
-      /* Hero terminal */
+
+      /* Bouncing tech logos in contact box */
+      .stack-bounce { position: absolute; right: clamp(1.5rem, 5vw, 4rem); top: 50%; transform: translateY(-50%);
+        display: grid; grid-template-columns: repeat(4, 3.6rem); gap: 1rem; z-index: 1; }
+      .stack-bounce span { width: 3.6rem; height: 3.6rem; border-radius: 16px; display: grid; place-items: center;
+        background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25);
+        backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+        animation: hop 2.4s cubic-bezier(0.3, 0, 0.3, 1) infinite; transition: background 0.2s; }
+      .stack-bounce span:hover { background: rgba(255,255,255,0.22); }
+      .stack-bounce img { width: 1.7rem; height: 1.7rem; display: block; }
+      .stack-bounce span:nth-child(4n+2) { animation-delay: -0.3s; } .stack-bounce span:nth-child(4n+3) { animation-delay: -0.6s; }
+      .stack-bounce span:nth-child(4n+4) { animation-delay: -0.9s; } .stack-bounce span:nth-child(n+5) { animation-duration: 2.8s; }
+      .stack-bounce span:nth-child(n+9) { animation-duration: 2.2s; }
+      @keyframes hop { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-14px); } 55% { transform: translateY(0); } 65% { transform: translateY(-4px); } 75% { transform: translateY(0); } }
+      @media (max-width: 1040px) { .stack-bounce { position: static; transform: none; margin-top: 2rem; grid-template-columns: repeat(6, 3rem); gap: 0.7rem; }
+        .stack-bounce span { width: 3rem; height: 3rem; } .stack-bounce img { width: 1.4rem; height: 1.4rem; } }
+      @media (max-width: 520px) { .stack-bounce { grid-template-columns: repeat(4, 3rem); } }
+\n      /* Hero terminal */
       .term-wrap { position: relative; justify-self: center; width: min(27rem, 92vw); }
       .term { border-radius: 18px; overflow: hidden; border: 1px solid var(--line);
         background: #0b0c1a; box-shadow: 0 30px 60px -25px rgba(0,0,0,0.6), 0 0 60px -20px rgba(139,92,246,0.55); }
@@ -1046,7 +1063,7 @@
           </div>
           <div class="xp-links">
             <a class="visit" href="https://www.onfonmedia.com/" target="_blank" rel="noopener">Visit Onfon Group <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
-            <a class="visit" href="https://play.google.com/store/search?q=onfon%20mobile&amp;c=apps" target="_blank" rel="noopener">Onfon Mobile app on Google Play <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+            <a class="visit" href="https://play.google.com/store/apps/details?id=com.asses.onfon" target="_blank" rel="noopener">Onfon Mobile app on Google Play <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
           </div>
         </article>
       </section>
@@ -1410,9 +1427,9 @@
               and solid APIs, databases and servers behind them.
             </p>
             <p>
-              Fun facts: my favourite bug is the one I've just fixed, and I talk
-              to my Docker containers more than I'd like to admit. They mostly
-              listen.
+              Fun fact: I talk to my Docker containers more than I'd like to admit.
+              They mostly listen, which is more than I can say for the school
+              printers I used to fix.
             </p>
             <p>
               Whether you're a small business that needs its first website, a
@@ -1440,6 +1457,7 @@
           <a href="https://github.com/suziejoy" target="_blank" rel="noopener">GitHub</a>
           <a href="Suzie-Joy-Musimbi-CV.pdf" download>Download CV</a>
         </div>
+        <div class="stack-bounce" aria-hidden="true"><span title="Python"><img src="https://cdn.simpleicons.org/python/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Flask"><img src="https://cdn.simpleicons.org/flask/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Apache OpenWhisk"><img src="https://cdn.simpleicons.org/apacheopenwhisk/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Apache Kafka"><img src="https://cdn.simpleicons.org/apachekafka/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Docker"><img src="https://cdn.simpleicons.org/docker/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="MySQL"><img src="https://cdn.simpleicons.org/mysql/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Linux"><img src="https://cdn.simpleicons.org/linux/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="GitHub"><img src="https://cdn.simpleicons.org/github/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="React"><img src="https://cdn.simpleicons.org/react/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Next.js"><img src="https://cdn.simpleicons.org/nextdotjs/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="PHP"><img src="https://cdn.simpleicons.org/php/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span><span title="Postman"><img src="https://cdn.simpleicons.org/postman/white" alt="" loading="lazy" width="28" height="28" onerror="this.parentNode.style.display='none'" /></span></div>
       </div>
 
       <footer>
